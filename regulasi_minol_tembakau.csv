@@ -1,0 +1,5 @@
+RegulationID,RegulationName,Sector,Domain,Level,Authority,Year,Presence
+R001,Permendag 20/2014,Minol,Distribusi,Permen,Kemendag,2014,1
+R002,PP 109/2012,Tembakau,Label/Iklan,PP,Kemenkes,2012,1
+R003,BPOM 5/2021,Minol,StandarMutu,Peraturan Lembaga,BPOM,2021,1
+R004,Permenkes 28/2013,Tembakau,Label,Permen,Kemenkes,2013,1
